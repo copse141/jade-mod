@@ -1,4 +1,7 @@
-# Jade 🔍 (v3.5.4) — Official Windows 10/11 (x64) Release Notes
+# Jade 🔍 — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `jade-mod-v3.5.4-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD JADE 🔍 (Windows 10/11 x64 Installer & Portable ZIP)**](https://theabctribe.com/r/jade-mod)
+
+- **Official Download Portal:** [**https://theabctribe.com/r/jade-mod**](https://theabctribe.com/r/jade-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** jade 🔍 cheat, jade 🔍 cheats, jade 🔍 trainer, jade 🔍 hack, jade 🔍 esp, jade 🔍 aimbot, jade 🔍 wallhack, jade 🔍 mod menu, jade 🔍 mod, jade 🔍 script, jade 🔍 free download, jade 🔍 2026
