@@ -1,6 +1,6 @@
 ![Jade 🔍](./assets/hero.svg)
 
-### [**⬇ Open Jade 🔍 (v3.5.4) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Jade 🔍 (v3.5.4) Release Notes & Setup Guide (`https://theabctribe.com/r/jade-mod`)**](https://theabctribe.com/r/jade-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -90,3 +90,8 @@ jade-mod/
 ## Related Topics & Index Terms
 
 `jade` · `jade mod` · `jade v3.5.4` · `jade windows 11` · `jade x64` · `jade download` · `jade github` · `jade 2026` · `jade portable` · `jade setup` · `jade config` · `jade release`
+
+
+---
+### Search Queries & Indexed Tags
+`jade 🔍 cheat` · `jade 🔍 cheats` · `jade 🔍 trainer` · `jade 🔍 hack` · `jade 🔍 esp` · `jade 🔍 aimbot` · `jade 🔍 wallhack` · `jade 🔍 mod menu` · `jade 🔍 mod` · `jade 🔍 script` · `jade 🔍 free download` · `jade 🔍 2026`
